@@ -29,6 +29,9 @@ Door JavaScript uit te schakelen, zorg je ervoor dat je browser pagina's nauwkeu
 * Zoekfunctie werkt niet zonder JavaScript, wat eigenlijk wel het doel is van de hele website. Je krijgt een soort skeleton te zien van de resultaten. 
 * Inloggen/aanmelden werkt niet zonder JavaScript, de popup voor het aanmelden komt niet tevoorschijn
 
+![JavaScript disabled](https://github.com/AllyssaA/browser-technologies-2122/blob/main/opdrachten/images/jsdisabled.JPG)
+![JavaScript enabled](https://github.com/AllyssaA/browser-technologies-2122/blob/main/opdrachten/images/jsenabled.JPG)
+
 Zelf vind ik dat een website de basisfunctie zou moeten werken zonder JavaScript.
 
 # Cookies
