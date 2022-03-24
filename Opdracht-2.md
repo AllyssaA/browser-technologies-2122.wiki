@@ -50,8 +50,12 @@ Cookies worden geïdentificeerd en gelezen door een "name-value" te paren. Deze 
 
 De server verzendt de cookie alleen wanneer hij wil dat de browser deze opslaat. De browser slaat cookies lokaal op om de "name-value" waardoor je wordt geïdentificeerd te onthouden.
 
-## Conclusie cookies airbnb
-Als je cookies blokkeert op de site, werkt de map niet.
+## Conclusie disable cookies op airbnb
+
+* map werkt niet
+* signup/login werkt niet
+
+
 
 
 # Bronnen
