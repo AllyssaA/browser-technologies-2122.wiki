@@ -32,8 +32,32 @@ Door JavaScript uit te schakelen, zorg je ervoor dat je browser pagina's nauwkeu
 Zelf vind ik dat een website de basisfunctie zou moeten werken zonder JavaScript.
 
 # Cookies
+Cookies zijn essentieel voor het internet van nu maar cookies zijn kwetsbaar voor je privacy. Cookies zijn gemaakt om persoonlijkere en gemakkelijkere websitebezoeken te geven. Cookies zorgen ervoor dat websites, aanmeldingen en winkelwagentjes meer onthouden. Maar cookies kunnen ook waardevol zijn voor criminelen om te bespioneren.
+
+Cookies zijn text files met kleine stukjes data, zoals je gebruikersnaam en wachtwoord, die worden gebruikt om je computer te identificeren terwijl je een computernetwerk gebruikt. Specifieke cookies, bekend als HTTP-cookies, worden gebruikt om specifieke gebruikers te identificeren en uw surfervaring op het web te verbeteren.
+
+## Verschillende type cookies
+
+### Magic cookies
+Magic cookies is een oude term die verwijst naar informatiepakketten die zonder wijzigingen worden verzonden en ontvangen. Gewoonlijk wordt dit gebruikt om in te loggen zoals een intern zakelijk netwerk. 
+
+### HTTP cookies
+HTTP cookies is een herbruikte versie van de magic cookies, deze zijn gebouwd voor het surfen op internet.
+Webbrowserprogrammeur Lou Montulli gebruikte de magic cookie als inspiratie in 1994. Hij hercreëerde dit concept voor browsers toen hij een online winkel hielp om hun overbelaste servers te herstellen.
+
+HTTP cookies zijn gebouwd voor browsers om informatie over de sessie van elke gebruiker bij te houden, te personaliseren en op te slaan. Een sessie verwijst alleen naar de tijd die u op een site doorbrengt. 
+Cookies worden geïdentificeerd en gelezen door een "name-value" te paren. Deze vertellen cookies waar ze naartoe moeten worden gestuurd en welke gegevens ze moeten oproepen.
+
+De server verzendt de cookie alleen wanneer hij wil dat de browser deze opslaat. De browser slaat cookies lokaal op om de "name-value" waardoor je wordt geïdentificeerd te onthouden.
+
+## Conclusie cookies airbnb
+Als je cookies blokkeert op de site, werkt de map niet.
 
 
+# Bronnen
+https://anonymania.com/disabling-javascript-browser-cons-pros/
+
+https://www.kaspersky.com/resource-center/definitions/cookies
 
 
 
