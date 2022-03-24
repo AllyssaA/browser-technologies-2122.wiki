@@ -3,6 +3,7 @@
 ## JavaScript uitzetten
 
 Chrome: Settings > Debugger > Disable JavaScript
+
 Firefox: Settings > Advanced settings > Disable JavaScript
 
 **Voordelen van uitschakelen:**
